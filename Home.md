@@ -24,29 +24,113 @@
 | MIDI | 실시간 모션 생성 | LAB |
 | GUI | 모션 편집 및 설정 | LAB |
 | ATC |                  | LAB |
-| USB2CAN|               | LAB |
+| USB2CAN| 션제어창지와 모션구동장치 통신연결 보조장치              | LAB |
 ### 모션 제어
 - 모션 전체를 제어하며, 모션 녹화(생성), 재생, 시스템 제어등의 역할
+
 | 명칭 | 내용 | 제조사 |
 |:-----:|:---:|:---:|
-| REC(녹화기)| 실시간 모션 생성 및 제어장치, 메인컨트롤러 | LAB |
-| PLAY | 모션 재생장치, 메인컨트롤러 | LAB |
+| REC(녹화기)| 실시간 모션 생성 및 제어장치 메인컨트롤러 | LAB |
+| PLAY | 모션 재생장치 메인컨트롤러 | LAB |
 
 ### 모션 구동
 -모션은 각 축으로 구분되며, 그 각축의 모션을 구동하는 역할
 -모션 구동 장치는 Controller , Driver, Motor 로 구분(모션 한 축당 각 장치가 별도로 필요)
+#### Controller
+| 분류| 명칭 | 내용 | 제조사 |
+|:-----:|:---:|:---:|:---:|
+| Controller| BASE| 모션제어장치 통신 및 전원 분배 | LAB |
+| AC Controller | MAI | AC motor 제어  | LAB |
+| BLDC Controller | MBI| BLDC motor 제어  | LAB |
+| Dynamixel Controller | DXL| Dynamixel motor 제어  | LAB |
+| RC Controller | MRI| RC motor 제어  | LAB |
+#### Driver
+| 분류| 명칭 | 내용 | 제조사 |
+|:-----:|:---:|:---:|:---:|
+| AC Drvier | AC servo Driver(MINAS A6) | AC motor 구동  | Panasonic |
+| BLDC Drvier | BLDC Drvier(EPOS4) | BLDC motor 구동  | maxon |
+
+### Motor
+| 분류| 명칭 | 내용 | 제조사 |
+|:-----:|:---:|:---:|:---:|
+| AC Motor |  AC Motor(MSMF) | AC motor | Panasonic |
+| BLDC Motor | BLDC motor | BLDC motor |  |
+| Dynamixel Motor |  Dynamixel motor | Dynamixel motor | 로보티즈 |
+| RC Motor |  RC servo motor | RC motor | 하이텍 |
 
 | 분류| 명칭 | 내용 | 제조사 |
 |:-----:|:---:|:---:|:---:|
+| Controller| BASE| 모션제어장치 통신 및 전원 분배 | LAB |
 | AC Controller | MAI | AC motor 제어  | LAB |
 | AC Drvier | AC servo Driver(MINAS A6) | AC motor 구동  | Panasonic |
 | AC Motor |  AC Motor(MSMF) | AC motor | Panasonic |
 | BLDC Controller | MBI| BLDC motor 제어  | LAB |
 | BLDC Drvier | BLDC Drvier(EPOS4) | BLDC motor 구동  | maxon |
-| BLDC Motor | BLDC motor | BLDC motor | - |
+| BLDC Motor | BLDC motor | BLDC motor |  |
 | Dynamixel Controller | DXL| Dynamixel motor 제어  | LAB |
-| Dynamixel Motor |  Dynamixel motor | Dynamixel motor | - |
+| Dynamixel Motor |  Dynamixel motor | Dynamixel motor | 로보티즈 |
 | RC Controller | MRI| RC motor 제어  | LAB |
-| RC Motor |  RC servo motor | RC motor | - |
+| RC Motor |  RC servo motor | RC motor | 하이텍 |
 
+## 제어박스 부속품
+- 제어기함 또는 제어박스등으로 불리우며, 모션 제어장치들로 구성됨
+- 오브제 시스템에 공통으로 들어자는 부속품
+
+| 명칭 | 내용 | 제조사 |
+|:-----:|:---:|:---:|
+| 차단기 | 시스템 전원 관리|  |
+| 노이즈 필터| 시스템 전원 관리|  |
+| SMPS | 시스템 전원 공급 |  |
+| 단자대 | 시스템 전원 분배|  |
+
+## 기타 장치
+-기타 부속품
+| 명칭 | 내용 | 제조사 |
+|:-----:|:---:|:---:|
+| SDcard| 모션 데이터 저장 메모리 |  |
+| Photo Sensor| 모션 원점, 리미트 설정 | 오토닉스 |
+
+## 케이블
+- 장치간 전력 공급 및 통신 연결
+
+* * *
+# System Configuration
+## 모션 생성 장치
+### MIDI
+### GUI
+### ATC
+### USB2CAN
+* * *
+## 모션 제어 장치
+### REC
+### PALY
+* * *
+## 모션 구동 장치
+### Controller
+#### BASE
+#### MAI
+#### MBI
+#### DXL
+#### MRI
+
+### Driver
+#### AC
+#### BLDC
+
+### Motor
+#### AC servo
+#### BLDC
+#### Dynamixel
+#### RC servo
+
+## 제어기함
+### 차단기
+### 노이즈필터
+### SMPS 
+### 단자내
+* * *
+## 기타 장치
+### SD card
+### Photo Sensor
+* * *
 * * *
