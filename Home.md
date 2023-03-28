@@ -10,4 +10,10 @@
 -오브제 모션을 녹화하여 플레이 하는 시스템 
 -오브제 구동을 위한 기능요소들을 모듈화 하여 각 기능 요구에 따라 필요한 모듈을 조립하여 쓰는 형태 
 
-![시스템 구성](https://github.com/kimjoonho-git/MRS-manual/issues/1#issue-1643281791)
+![시스템 구성](https://user-images.githubusercontent.com/77485097/228149904-ac242c58-463d-42b8-a52b-07c590fa04bc.png)
+
+## 시스템 영상
+
+
+
+* * *
