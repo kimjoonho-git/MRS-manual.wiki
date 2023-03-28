@@ -134,3 +134,34 @@
 ### Photo Sensor
 * * *
 * * *
+# Connection & Wiring
+## 제어기함 구성
+- 
+## 전원 구성
+
+## 통신 구성
+
+## 모션 축 구성(모터 및 센서)
+
+## 구성 예시
+[계통도_giant_face.pdf](https://github.com/kimjoonho-git/MRS-manual/files/11086967/_giant_face.pdf)
+* * *
+* * *
+# Motion Setting
+## SDcard(Motion Data)
+### Log
+### Media
+### Setting
+### Midi
+## MIDI
+## GUI
+
+* * *
+* * *
+# Driver Setting
+## AC servo Motor Driver
+## BLDC Motor Driver 
+## RC servo Motor
+* * *
+* * *
+
