@@ -180,7 +180,7 @@
 
 - 모션 편집 툴
 ### Setting
-![image](https://user-images.githubusercontent.com/77485097/228452310-f458fc27-27d7-47df-8902-44c2d612e69b.png){: width="100" height="100"}
+![image](https://user-images.githubusercontent.com/77485097/228452310-f458fc27-27d7-47df-8902-44c2d612e69b.png)
 
 | 파일 | 내용 | 예시 | 비고 |
 |:-----:|:---:|:---:|:---:|
