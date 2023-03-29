@@ -147,14 +147,23 @@
 * * *
 # Motion Setting
 ## SDcard(Motion Data)
+ -Protocol 1.6 기준 
+| 폴더 | 내용 | 비고 |
+|:-----:|:---:|:---:|
+| Log | 모션 중 이벤트 기록 |  |
+| Media | 모션 움직임 데이터 |  |
+| Setting | 모션 설정 데이터 |  |
+| Midi | 미디 설정 데이터 |  |
+
 ### Log
 ### Media
 | 파일 | 내용 | 비고 |
 |:-----:|:---:|:---:|
 | MT_ALL.cvs | 모션제어용 파일 | hex file |
-| MTC_ALL.cvs | 모션편집용 파일 |  |
+| MTC_ALL.cvs | 모션편집용 파일 | ID,Motion data |
 - Motion data 는 서로 변환이 가능 (전용 툴 사용하여 변환) 
 - Motion Data 변환 
+- Motion data : 0 ~ 4095
 
 | 파일 | Motion ID | 비고 |
 |:-----:|:---:|:---:|
@@ -163,13 +172,26 @@
 
 - 모션 편집 툴
 ### Setting
-| 파일 | 내용 | 비고 |
-|:-----:|:---:|:---:|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| 파일 | 내용 | 예시 | 비고 |
+|:-----:|:---:|:---:|:---:|
+| MT_AT.txt | 축ID, 카운트  | 1.2,8314668 | AC,BLDC motor의 기준점 Absolute 위치값 저장 |
+| MT_ATT.txt | 축ID | 1.2 | MT_AT 백업용, 축만 표시 |
+| MT_CT.txt | 모션반복 | 100 | 모션을 반복 횟수 만큼 움직임후 멈춤 |
+| MT_LI.txt | 축ID,Min값, Max값 | 2.4,300,3800 | 축의 모션 값의 제한 설정 |
+| MT_LK.txt | 축ID1,offest1, 축ID2, offset2 | 2.4,290,2.5,-290 | ID1과 ID2를 링크로 연결, 모션 오프셋 설정 |
+| MT_MS.txt | Data | MASTER | 제어보드의 MASTER/SLAVE 설정  |
+| MT_RP.txt | Data | 1 | 모션 반복재생 설정, 0:사용안함, 1:반복재생 |
+| MT_SQ.txt | |  |  |
+| MT_ST.txt | AC,축ID,센서방향,모션각도,초기위치값,감속비, 초기화 순서 | AC,1.2,CCW,13000,0000,20,1 | ACmotor 설정값 |
+| MT_ST.txt | BLDC,축ID,센서방향,모션각도,초기위치값,감속비, 한바퀴카운트, 초기화 순서 | BLDC,3.1,CW,2500,1000,50,4000,1 | BLDCmotor 설정값 |
+| MT_ST.txt |  |  | RC, Dynamixel morot는 설정값 없음 |
+| MT_UN.txt |  |  |  |
+
+![MT_ST 설정값](https://user-images.githubusercontent.com/77485097/228452030-a25bdf4f-14f5-4063-8f0a-6c7db159ca9f.png)
+
+
 ### Midi
+
 ## MIDI
 
 ## GUI
@@ -185,11 +207,14 @@
 * * *
 # CAN 통신 프로토콜 
 - MRS 는 [CAN2.0] 기반으로 기기 간 통신함
--기본 통신규격 정리 : CAN ex, 속도 등---
 | 규격 | 속도 | 비고 |
 |:-----:|:---:|:---:|
 | CAN2.0B | 1Mbps |  |
--CAN1 CAN2 분류
+
+- CAN 통신은 2종류로 나뉜다. 
+- CAN1 : 모션 제어 
+- CAN2 : 모션 생성
+- 유의사항 : 통신 선 양단에 종단 저항(120 Ohm) 설치 필수
 
 ## P1.0
 - 초기 프로토콜
