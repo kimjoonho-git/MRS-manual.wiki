@@ -1,6 +1,6 @@
 # MRS
-## Motion Recording System(이하 MRS)
-- 키네틱 오브제의 움직임의 표현에 적합한 모션 제어시스템
+## Motion Recording System
+- 키네틱 오브제의 움직임의 표현에 적합한 모션 제어 시스템
 - 키네틱 오브제(움직임이 있는 오브제)
 
 ## 문서 내역
@@ -33,51 +33,51 @@
 |:-----:|:---:|:---:|
 | MIDI | 실시간 모션 생성 | LAB |
 | GUI | 모션 편집 및 설정 | LAB |
-| ATC |                  | LAB |
-| USB2CAN| 션제어창지와 모션구동장치 통신연결 보조장치              | LAB |
+| ATC | 실시간 모션 생성 | LAB |
+| USB2CAN| 모션제어창지와 모션구동장치 통신연결 보조 장치 | LAB |
 ### 모션 제어
-- 모션 전체를 제어하며, 모션 녹화(생성), 재생, 시스템 제어등의 역할
+- 모션 전체를 제어하며, 모션 녹화(생성), 재생, 시스템 제어 등의 역할
 
 | 명칭 | 내용 | 제조사 |
 |:-----:|:---:|:---:|
-| REC(녹화기)| 실시간 모션 생성 및 제어장치 메인컨트롤러 | LAB |
-| PLAY | 모션 재생장치 메인컨트롤러 | LAB |
+| REC(녹화기)| 실시간 모션 생성 및 제어장치, 메인컨트롤러 | LAB |
+| PLAY | 모션 재생장치, 메인컨트롤러 | LAB |
 
 ### 모션 구동
-- 모션은 각 축으로 구분되며, 그 각축의 모션을 구동하는 역할  
+- 모션은 각 축으로 구분되며, 그 각 축의 모션을 구동하는 역할  
 - 모션 구동 장치는 Controller , Driver, Motor 로 구분(모션 한 축당 각 장치가 별도로 필요)  
-#### Controller
+#### Controller board
 | 분류| 명칭 | 내용 | 제조사 |
 |:-----:|:---:|:---:|:---:|
-| Controller| BASE| 모션제어장치 통신 및 전원 분배 | LAB |
-| AC Controller | MAI | AC motor 제어  | LAB |
-| BLDC Controller | MBI| BLDC motor 제어  | LAB |
-| Dynamixel Controller | DXL| Dynamixel motor 제어  | LAB |
-| RC Controller | MRI| RC motor 제어  | LAB |
+| Controller| BASE| Controller board 통신 및 전원 분배 | LAB |
+| AC | MAI | AC motor 제어  | LAB |
+| BLDC | MBI| BLDC motor 제어 | LAB |
+| Dynamixel | DXL| Dynamixel motor 제어  | LAB |
+| RC | MRI| RC motor 제어  | LAB |
 #### Driver
 | 분류| 명칭 | 내용 | 제조사 |
 |:-----:|:---:|:---:|:---:|
-| AC Drvier | AC servo Driver(MINAS A6) | AC motor 구동  | Panasonic |
-| BLDC Drvier | BLDC Drvier(EPOS4) | BLDC motor 구동  | maxon |
+| AC | AC servo Driver(MINAS A6) | AC motor 구동  | Panasonic |
+| BLDC | BLDC Drvier(EPOS4) | BLDC motor 구동  | maxon |
 
 #### Motor
 | 분류| 명칭 | 내용 | 제조사 |
 |:-----:|:---:|:---:|:---:|
-| AC Motor |  AC Motor(MSMF) | AC motor | Panasonic |
-| BLDC Motor | BLDC motor | BLDC motor |  |
-| Dynamixel Motor |  Dynamixel motor | Dynamixel motor | 로보티즈 |
-| RC Motor |  RC servo motor | RC motor | 하이텍 |
+| AC |  AC Motor(MSMF) | AC motor | Panasonic |
+| BLDC | BLDC motor | BLDC motor | maxon |
+| Dynamixel |  Dynamixel motor | Dynamixel motor | 로보티즈 |
+| RC |  RC servo motor | RC motor | 하이텍 |
 
 ### 제어박스 부속품
-- 제어기함 또는 제어박스등으로 불리우며, 모션 제어장치들로 구성됨
-- 오브제 시스템에 공통으로 들어자는 부속품
+- 제어기함 또는 제어박스 등으로 불리우며, 모션 제어장치들로 구성됨
+- 오브제 시스템에 공통으로 들어가는 부속품
 
 | 명칭 | 내용 | 제조사 |
 |:-----:|:---:|:---:|
-| 차단기 | 시스템 전원 관리|  |
+| 차단기 | 시스템 전원 관리| LS산전 |
 | 노이즈 필터| 시스템 전원 관리|  |
-| SMPS | 시스템 전원 공급 |  |
-| 단자대 | 시스템 전원 분배|  |
+| SMPS | 시스템 전원 공급 | MINWELL |
+| 단자대 | 시스템 전원 분배| 오토닉스 |
 
 ### 기타 장치
 - 기타 부속품
@@ -89,6 +89,7 @@
 
 ### 케이블
 - 장치간 전력 공급 및 통신 연결
+
 * * * 
 * * *
 # System Configuration
@@ -101,10 +102,14 @@
 ## 모션 제어 장치
 ### REC
 ### PLAY
+![PLAY](https://user-images.githubusercontent.com/77485097/228476939-23f5663d-b76c-4703-bced-093b967e05dc.png)
+
 * * *
 ## 모션 구동 장치
 ### Controller
 #### BASE
+![base10](https://user-images.githubusercontent.com/77485097/228476029-ff88105b-2485-4a25-8f85-e4314f32943f.png)
+- 핀멥
 #### MAI
 #### MBI
 #### DXL
@@ -175,7 +180,7 @@
 
 - 모션 편집 툴
 ### Setting
-![image](https://user-images.githubusercontent.com/77485097/228452310-f458fc27-27d7-47df-8902-44c2d612e69b.png)
+![image](https://user-images.githubusercontent.com/77485097/228452310-f458fc27-27d7-47df-8902-44c2d612e69b.png){: width="100" height="100"}
 
 | 파일 | 내용 | 예시 | 비고 |
 |:-----:|:---:|:---:|:---:|
