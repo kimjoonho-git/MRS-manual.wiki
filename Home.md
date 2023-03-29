@@ -1,15 +1,25 @@
 # MRS
-> Motion Recording System(이하 MRS)
+## Motion Recording System(이하 MRS)
 - 키네틱 오브제의 움직임의 표현에 적합한 모션 제어시스템
 - 키네틱 오브제(움직임이 있는 오브제)
 
-- 목차
+## 문서 내역
+- MRS maunal
+ 
+| 날짜 | Ver | 작성자 | 비고 |
+|:-----:|:---:|:---:|:---:|
+| 2022.03.01 | V1.0 | 노종성 | 기존 문서 작성 초안 |
+| 2023.03.29 | V2.0 | 김준호 | 변경사항 추가, 내용 정리 |
 
+## 목차  
+
+* * * 
+* * * 
 # Introduciton
 ## 시스템 설명
--오브제 모션을 녹화하여 플레이 하는 시스템 
--오브제 구동을 위한 기능요소들을 모듈화 하여 각 기능 요구에 따라 필요한 모듈을 조립하여 쓰는 형태 
--오브제 모션 구동을 위한 액추에이터 및 드라이버는 상용제품 사용
+- 오브제 모션을 녹화하여 플레이 하는 시스템 
+- 오브제 구동을 위한 기능요소 들을 모듈화 하여 각 기능 요구에 따라 필요한 모듈을 조립하여 쓰는 형태   
+- 오브제 모션 구동을 위한 액추에이터 및 드라이버는 상용 제품 사용  
 
 ![시스템 구성](https://user-images.githubusercontent.com/77485097/228151357-623b717c-1f16-4db0-acad-37daf87f231c.png)
 
@@ -34,8 +44,8 @@
 | PLAY | 모션 재생장치 메인컨트롤러 | LAB |
 
 ### 모션 구동
--모션은 각 축으로 구분되며, 그 각축의 모션을 구동하는 역할
--모션 구동 장치는 Controller , Driver, Motor 로 구분(모션 한 축당 각 장치가 별도로 필요)
+- 모션은 각 축으로 구분되며, 그 각축의 모션을 구동하는 역할  
+- 모션 구동 장치는 Controller , Driver, Motor 로 구분(모션 한 축당 각 장치가 별도로 필요)  
 #### Controller
 | 분류| 명칭 | 내용 | 제조사 |
 |:-----:|:---:|:---:|:---:|
@@ -50,7 +60,7 @@
 | AC Drvier | AC servo Driver(MINAS A6) | AC motor 구동  | Panasonic |
 | BLDC Drvier | BLDC Drvier(EPOS4) | BLDC motor 구동  | maxon |
 
-### Motor
+#### Motor
 | 분류| 명칭 | 내용 | 제조사 |
 |:-----:|:---:|:---:|:---:|
 | AC Motor |  AC Motor(MSMF) | AC motor | Panasonic |
@@ -58,21 +68,7 @@
 | Dynamixel Motor |  Dynamixel motor | Dynamixel motor | 로보티즈 |
 | RC Motor |  RC servo motor | RC motor | 하이텍 |
 
-| 분류| 명칭 | 내용 | 제조사 |
-|:-----:|:---:|:---:|:---:|
-| Controller| BASE| 모션제어장치 통신 및 전원 분배 | LAB |
-| AC Controller | MAI | AC motor 제어  | LAB |
-| AC Drvier | AC servo Driver(MINAS A6) | AC motor 구동  | Panasonic |
-| AC Motor |  AC Motor(MSMF) | AC motor | Panasonic |
-| BLDC Controller | MBI| BLDC motor 제어  | LAB |
-| BLDC Drvier | BLDC Drvier(EPOS4) | BLDC motor 구동  | maxon |
-| BLDC Motor | BLDC motor | BLDC motor |  |
-| Dynamixel Controller | DXL| Dynamixel motor 제어  | LAB |
-| Dynamixel Motor |  Dynamixel motor | Dynamixel motor | 로보티즈 |
-| RC Controller | MRI| RC motor 제어  | LAB |
-| RC Motor |  RC servo motor | RC motor | 하이텍 |
-
-## 제어박스 부속품
+### 제어박스 부속품
 - 제어기함 또는 제어박스등으로 불리우며, 모션 제어장치들로 구성됨
 - 오브제 시스템에 공통으로 들어자는 부속품
 
@@ -83,16 +79,17 @@
 | SMPS | 시스템 전원 공급 |  |
 | 단자대 | 시스템 전원 분배|  |
 
-## 기타 장치
--기타 부속품
+### 기타 장치
+- 기타 부속품
+
 | 명칭 | 내용 | 제조사 |
 |:-----:|:---:|:---:|
 | SDcard| 모션 데이터 저장 메모리 |  |
 | Photo Sensor| 모션 원점, 리미트 설정 | 오토닉스 |
 
-## 케이블
+### 케이블
 - 장치간 전력 공급 및 통신 연결
-
+* * * 
 * * *
 # System Configuration
 ## 모션 생성 장치
@@ -103,7 +100,7 @@
 * * *
 ## 모션 제어 장치
 ### REC
-### PALY
+### PLAY
 * * *
 ## 모션 구동 장치
 ### Controller
@@ -136,13 +133,13 @@
 * * *
 # Connection & Wiring
 ## 제어기함 구성
-- 계통도
+-계통도 넣기---
 ## 전원 구성
-- 계통도
+-계통도 넣기---
 ## 통신 구성
-- 계통도
+-계통도 넣기---
 ## 모션 축 구성(모터 및 센서)
-- 계통도
+-계통도 넣기---
 
 ## 구성 예시
 [계통도_giant_face.pdf](https://github.com/kimjoonho-git/MRS-manual/files/11086967/_giant_face.pdf)
@@ -166,6 +163,12 @@
 
 - 모션 편집 툴
 ### Setting
+| 파일 | 내용 | 비고 |
+|:-----:|:---:|:---:|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 ### Midi
 ## MIDI
 
@@ -176,7 +179,28 @@
 # Driver Setting
 ## AC servo Motor Driver
 ## BLDC Motor Driver 
+## Dynamixel Motor
 ## RC servo Motor
 * * *
 * * *
+# CAN 통신 프로토콜 
+- MRS 는 [CAN2.0] 기반으로 기기 간 통신함
+-기본 통신규격 정리 : CAN ex, 속도 등---
+| 규격 | 속도 | 비고 |
+|:-----:|:---:|:---:|
+| CAN2.0B | 1Mbps |  |
+-CAN1 CAN2 분류
+
+## P1.0
+- 초기 프로토콜
+## P1.5
+- 기본 프로토콜 
+## P1.6
+- ID : [ID] -> [main ID] , [SUB ID]  로 변경
+## P2.0
+- GUI 개발과 함께 프로토콜 변경
+* * *
+* * *
+# Error
+
 
