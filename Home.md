@@ -192,7 +192,8 @@
 | MT_ST.txt |  |  | RC, Dynamixel morot는 설정값 없음 |
 | MT_UN.txt |  |  |  |
 
-- MT_ST 설정값 정
+- MT_ST 설정값 내용
+
 ![MT_ST 설정값](https://user-images.githubusercontent.com/77485097/228452030-a25bdf4f-14f5-4063-8f0a-6c7db159ca9f.png)
 
 ### Midi
