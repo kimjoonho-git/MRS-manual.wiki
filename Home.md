@@ -108,7 +108,8 @@
 ## 모션 구동 장치
 ### Controller
 #### BASE
-![base10](https://user-images.githubusercontent.com/77485097/228476029-ff88105b-2485-4a25-8f85-e4314f32943f.png)
+![base10](https://user-images.githubusercontent.com/77485097/228480857-a6c40677-369e-4d1a-bf83-a2126dbb379d.png)
+
 - 핀멥
 #### MAI
 #### MBI
