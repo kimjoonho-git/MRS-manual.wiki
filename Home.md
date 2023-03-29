@@ -148,6 +148,8 @@
 # Motion Setting
 ## SDcard(Motion Data)
  -Protocol 1.6 기준 
+![image](https://user-images.githubusercontent.com/77485097/228452430-6af37b93-f94f-47cd-9651-6a1754b0fb94.png)
+
 | 폴더 | 내용 | 비고 |
 |:-----:|:---:|:---:|
 | Log | 모션 중 이벤트 기록 |  |
@@ -156,6 +158,7 @@
 | Midi | 미디 설정 데이터 |  |
 
 ### Log
+
 ### Media
 | 파일 | 내용 | 비고 |
 |:-----:|:---:|:---:|
@@ -172,6 +175,8 @@
 
 - 모션 편집 툴
 ### Setting
+![image](https://user-images.githubusercontent.com/77485097/228452310-f458fc27-27d7-47df-8902-44c2d612e69b.png)
+
 | 파일 | 내용 | 예시 | 비고 |
 |:-----:|:---:|:---:|:---:|
 | MT_AT.txt | 축ID, 카운트  | 1.2,8314668 | AC,BLDC motor의 기준점 Absolute 위치값 저장 |
@@ -187,10 +192,17 @@
 | MT_ST.txt |  |  | RC, Dynamixel morot는 설정값 없음 |
 | MT_UN.txt |  |  |  |
 
+- MT_ST 설정값 정
 ![MT_ST 설정값](https://user-images.githubusercontent.com/77485097/228452030-a25bdf4f-14f5-4063-8f0a-6c7db159ca9f.png)
 
-
 ### Midi
+![image](https://user-images.githubusercontent.com/77485097/228452664-0d8da735-374e-4208-a95c-2ab99586d599.png)
+
+#### motor
+![image](https://user-images.githubusercontent.com/77485097/228452710-4cec1d3b-8b95-48be-bbeb-9f18386042b5.png)
+
+#### page
+![image](https://user-images.githubusercontent.com/77485097/228452760-4b2c19df-507e-4a3e-bddb-dccc4df9c01f.png)
 
 ## MIDI
 
