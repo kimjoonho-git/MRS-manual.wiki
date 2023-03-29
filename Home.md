@@ -158,6 +158,7 @@
 | MTC_ALL.cvs | 모션편집용 파일 |  |
 - Motion data 는 서로 변환이 가능 (전용 툴 사용하여 변환) 
 - Motion Data 변환 
+
 | 파일 | Motion ID | 비고 |
 |:-----:|:---:|:---:|
 | MotionData변환기 | 1~255 | 오리지날 |
