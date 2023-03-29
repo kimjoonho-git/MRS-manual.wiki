@@ -136,12 +136,13 @@
 * * *
 # Connection & Wiring
 ## 제어기함 구성
-- 
+- 계통도
 ## 전원 구성
-
+- 계통도
 ## 통신 구성
-
+- 계통도
 ## 모션 축 구성(모터 및 센서)
+- 계통도
 
 ## 구성 예시
 [계통도_giant_face.pdf](https://github.com/kimjoonho-git/MRS-manual/files/11086967/_giant_face.pdf)
@@ -151,9 +152,22 @@
 ## SDcard(Motion Data)
 ### Log
 ### Media
+| 파일 | 내용 | 비고 |
+|:-----:|:---:|:---:|
+| MT_ALL.cvs | 모션제어용 파일 | hex file |
+| MTC_ALL.cvs | 모션편집용 파일 |  |
+- Motion data 는 서로 변환이 가능 (전용 툴 사용하여 변환) 
+- Motion Data 변환 
+| 파일 | Motion ID| 비고 |
+|:-----:|:---:|:---:|
+| MotionData변환기| 1~255 | 오리지날 |
+| MotionData변환기_p2| 1-1 ~ 1-255 ~255-255 | SUB ID 포함 |
+
+- 모션 편집 툴
 ### Setting
 ### Midi
 ## MIDI
+
 ## GUI
 
 * * *
