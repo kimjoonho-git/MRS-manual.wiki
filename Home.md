@@ -95,6 +95,8 @@
 # System Configuration
 ## 모션 생성 장치
 ### MIDI
+![MIDI](https://user-images.githubusercontent.com/77485097/229072030-2a1f6ba9-d413-4ddb-89b9-4d8b5ed7d25b.png)
+
 ### GUI
 ### ATC
 ### USB2CAN
