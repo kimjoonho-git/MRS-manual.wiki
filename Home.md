@@ -125,32 +125,60 @@
 ### Driver
 #### AC(panasonic) 
 ![ACservo driver](https://user-images.githubusercontent.com/77485097/229055360-f8db0ea8-0e46-4e60-bf0a-6cd4850fcbf1.png)
-
+- 종류 : MINAS A6 series
+- 전압 : AC220V 단상 or AC110V 단상 
+- 전력 : 50W, 100W, 200W, 400W, 750W, 1000W, 1500W, 2000W 사용 
+---카탈로그 링크--- 
 #### BLDC(maxon)
 ![MBDC driver_maxon](https://user-images.githubusercontent.com/77485097/229057135-b276d380-6f28-485c-8a47-6b63bbc5b7bc.PNG)
+- EPOS4 Micro : 24V 120W 
+---카탈로그 링크--- 
 
 ### Motor
 #### AC servo(panasonic)
 ![AC motor](https://user-images.githubusercontent.com/77485097/229062243-95816f5b-9256-44a6-b86b-975d357511b1.png)
-
+- 종류 : 저관성모터 (MSMF series)
+- 전압 : AC220V 단상 or AC110V 단상 
+- 전력 : 50W, 100W, 200W, 400W, 750W, 1000W, 1500W, 2000W 사용 
+---카탈로그--- 
 #### BLDC(maxon)
 ![bldc motor_maxon ](https://user-images.githubusercontent.com/77485097/229062648-6bdd2719-190a-42ae-b030-c95f22f75adf.png)
-
+---카탈로그 링크--- 
 #### Dynamixel
 
 #### RC servo(HiTec)
 ![RC motor_hitec)](https://user-images.githubusercontent.com/77485097/229063091-af36d3a1-da3b-4833-a201-318abfdfed85.png)
-
+---카탈로그 링크--- 
 
 ## 제어기함
+
 ### 차단기
+![차단기](https://user-images.githubusercontent.com/77485097/229069349-d81e244c-5e9e-49b5-b3fb-ca20638ab039.png)
+- 상 : 단상
+-  용량 : 16A, 20A, 25A, 30A 등
+
+
 ### 노이즈필터
+![라인필터](https://user-images.githubusercontent.com/77485097/229069309-a2d5e9b7-3c24-4628-a453-13177fafaa1d.png)
+- 모델명 : WYFS30T1BD
+- 제조사 : 
+
 ### SMPS 
-### 단자내
+![SMPS](https://user-images.githubusercontent.com/77485097/229070397-5e0a948e-15a3-4aac-a21a-0b96f0a9f8e3.png)
+- 입력전압 : AC220 or AC110
+- 용량 : 100W, 200W, 400W 등
+
+### 단자내(Autonics)
+![단자대](https://user-images.githubusercontent.com/77485097/229067293-e3c24a12-d904-4b50-99a3-df24f4bd0607.png)
+- Autonics 포토 마이크로센서 BS3,4,5 series 사용
+
 * * *
 ## 기타 장치
 ### SD card
+![sd card](https://user-images.githubusercontent.com/77485097/229067166-56e0939c-c353-4484-b1fd-4051b5f7f52e.png)
+- 8g 이상사용
 ### Photo Sensor
+
 * * *
 * * *
 # Connection & Wiring
