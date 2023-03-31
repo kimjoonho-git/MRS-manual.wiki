@@ -101,23 +101,30 @@
 * * *
 ## 모션 제어 장치
 ### REC
+
 ### PLAY
-![PLAY](https://user-images.githubusercontent.com/77485097/228476939-23f5663d-b76c-4703-bced-093b967e05dc.png)
+![PLAY](https://user-images.githubusercontent.com/77485097/229042767-8ed58c1a-1394-420e-b5c6-75d94fb7f54d.png)
 
 * * *
 ## 모션 구동 장치
 ### Controller
 #### BASE
-![base10](https://user-images.githubusercontent.com/77485097/228480857-a6c40677-369e-4d1a-bf83-a2126dbb379d.png)
+![base10](https://user-images.githubusercontent.com/77485097/229042787-cac734b6-a356-45c5-a2d7-14d3905f3ec5.png)
 
 - 핀멥
 #### MAI
+![MAI](https://user-images.githubusercontent.com/77485097/229042821-e9436520-af83-42bc-a5ab-89d606f708d5.png)
+
 #### MBI
+![MBI](https://user-images.githubusercontent.com/77485097/229044046-dd5b19dc-f137-4f30-8a32-eb292daab54d.png)
+
 #### DXL
 #### MRI
+![MRI](https://user-images.githubusercontent.com/77485097/229042848-02551458-b3d9-44b7-8a26-8c840154907a.png)
 
 ### Driver
 #### AC
+
 #### BLDC
 
 ### Motor
