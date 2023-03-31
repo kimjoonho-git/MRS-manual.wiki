@@ -123,17 +123,24 @@
 ![MRI](https://user-images.githubusercontent.com/77485097/229042848-02551458-b3d9-44b7-8a26-8c840154907a.png)
 
 ### Driver
-#### AC  
+#### AC(panasonic) 
 ![ACservo driver](https://user-images.githubusercontent.com/77485097/229055360-f8db0ea8-0e46-4e60-bf0a-6cd4850fcbf1.png)
 
-#### BLDC
+#### BLDC(maxon)
 ![MBDC driver_maxon](https://user-images.githubusercontent.com/77485097/229057135-b276d380-6f28-485c-8a47-6b63bbc5b7bc.PNG)
 
 ### Motor
-#### AC servo
-#### BLDC
+#### AC servo(panasonic)
+![AC motor](https://user-images.githubusercontent.com/77485097/229062243-95816f5b-9256-44a6-b86b-975d357511b1.png)
+
+#### BLDC(maxon)
+![bldc motor_maxon ](https://user-images.githubusercontent.com/77485097/229062648-6bdd2719-190a-42ae-b030-c95f22f75adf.png)
+
 #### Dynamixel
-#### RC servo
+
+#### RC servo(HiTec)
+![RC motor_hitec)](https://user-images.githubusercontent.com/77485097/229063091-af36d3a1-da3b-4833-a201-318abfdfed85.png)
+
 
 ## 제어기함
 ### 차단기
