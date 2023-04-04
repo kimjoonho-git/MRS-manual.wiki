@@ -98,52 +98,64 @@
 ## 모션 생성 장치
 ### MIDI
 ![MIDI](https://user-images.githubusercontent.com/77485097/229072030-2a1f6ba9-d413-4ddb-89b9-4d8b5ed7d25b.png)
-
+- 실시간 오브제 모션 생성
 ### GUI
 ### ATC
 ### USB2CAN
+- 데이터 변환 : USB <-> CAN
 * * *
 ## 모션 제어 장치
 ### REC
 
+- 모션 생성(녹화) 및 제어 장치
+
 ### PLAY
 ![PLAY](https://user-images.githubusercontent.com/77485097/229042767-8ed58c1a-1394-420e-b5c6-75d94fb7f54d.png)
-
+- 모션 실행 및 제어 장치
 * * *
 ## 모션 구동 장치
 ### Controller
 #### BASE
 ![base10](https://user-images.githubusercontent.com/77485097/229042787-cac734b6-a356-45c5-a2d7-14d3905f3ec5.png)
-
+- MRS board(모션 구동 장치)를 연결 하고 통신 및 전원을 분배 
 - 핀멥
 #### MAI
 ![MAI](https://user-images.githubusercontent.com/77485097/229042821-e9436520-af83-42bc-a5ab-89d606f708d5.png)
-
+- AC servo motor 제어
 #### MBI
 ![MBI](https://user-images.githubusercontent.com/77485097/229044046-dd5b19dc-f137-4f30-8a32-eb292daab54d.png)
-
+- BLDC motor 제어
 #### DXL
+
+- Dynamixel motor 제어
 #### MRI
 ![MRI](https://user-images.githubusercontent.com/77485097/229042848-02551458-b3d9-44b7-8a26-8c840154907a.png)
+- RC servo motor 제어
 
 ### Driver
 #### AC(panasonic) 
 ![ACservo driver](https://user-images.githubusercontent.com/77485097/229055360-f8db0ea8-0e46-4e60-bf0a-6cd4850fcbf1.png)
+- AC servo motor 구동
 - 종류 : MINAS A6 series
 - 전압 : AC220V 단상 or AC110V 단상 
-- 전력 : 50W, 100W, 200W, 400W, 750W, 1000W, 1500W, 2000W 사용 
+- 용량 : 50W, 100W, 200W, 400W, 750W, 1000W, 1500W, 2000W 사용 
 ---카탈로그 링크--- 
 #### BLDC(maxon)
 ![MBDC driver_maxon](https://user-images.githubusercontent.com/77485097/229057135-b276d380-6f28-485c-8a47-6b63bbc5b7bc.PNG)
+- BLDC motor 구동
 - EPOS4 Micro : 24V 120W 
 ---카탈로그 링크--- 
+#### Dynamixel
+- 별도의 Driver 없음
+#### RC
+- 별도의 Driver 없음
 
 ### Motor
 #### AC servo(panasonic)
 ![AC motor](https://user-images.githubusercontent.com/77485097/229062243-95816f5b-9256-44a6-b86b-975d357511b1.png)
-- 종류 : 저관성모터 (MSMF series)
+- 종류 : panasonic 저관성모터 (MSMF series)
 - 전압 : AC220V 단상 or AC110V 단상 
-- 전력 : 50W, 100W, 200W, 400W, 750W, 1000W, 1500W, 2000W 사용 
+- 용량 : 50W, 100W, 200W, 400W, 750W, 1000W, 1500W, 2000W 사용 
 ---카탈로그--- 
 #### BLDC(maxon)
 ![bldc motor_maxon ](https://user-images.githubusercontent.com/77485097/229062648-6bdd2719-190a-42ae-b030-c95f22f75adf.png)
@@ -158,30 +170,37 @@
 
 ### 차단기
 ![차단기](https://user-images.githubusercontent.com/77485097/229069349-d81e244c-5e9e-49b5-b3fb-ca20638ab039.png)
-- 상 : 단상
--  용량 : 16A, 20A, 25A, 30A 등
+- 전원 입력부, 전기 회로 보호 및 전력 차단
+- 전압 : 단상 AC220V , 단상 AC110V
+- 용량 : 16A, 20A, 25A, 30A 등
 
 
 ### 노이즈필터
 ![라인필터](https://user-images.githubusercontent.com/77485097/229069309-a2d5e9b7-3c24-4628-a453-13177fafaa1d.png)
+- 전원 노이즈 저감
+- 단일 모델 사용
 - 모델명 : WYFS30T1BD
-- 제조사 : 
 
 ### SMPS 
 ![SMPS](https://user-images.githubusercontent.com/77485097/229070397-5e0a948e-15a3-4aac-a21a-0b96f0a9f8e3.png)
-- 입력전압 : AC220 or AC110
+- MRS의 전원 공급
+- 입력 전압 : AC220 or AC110
+- 출력 전압 : DC24V
 - 용량 : 100W, 200W, 400W 등
 
 ### 단자내(Autonics)
 ![단자대](https://user-images.githubusercontent.com/77485097/229067293-e3c24a12-d904-4b50-99a3-df24f4bd0607.png)
+- 전원 분배
 - Autonics 포토 마이크로센서 BS3,4,5 series 사용
 
 * * *
 ## 기타 장치
 ### SD card
 ![sd card](https://user-images.githubusercontent.com/77485097/229067166-56e0939c-c353-4484-b1fd-4051b5f7f52e.png)
-- 8g 이상사용
+- 모션 데이터 저장
+- 8g 이상 사용
 ### Photo Sensor
+- 모션 범위 및 제한 설정
 
 * * *
 * * *
@@ -242,12 +261,10 @@
 | MT_RP.txt | Data | 1 | 모션 반복재생 설정, 0:사용안함, 1:반복재생 |
 | MT_SQ.txt | |  |  |
 | MT_ST.txt | AC,축ID,센서방향,모션각도,초기위치값,감속비, 초기화 순서 | AC,1.2,CCW,13000,0000,20,1 | ACmotor 설정값 |
-| MT_ST.txt | BLDC,축ID,센서방향,모션각도,초기위치값,감속비, 한바퀴카운트, 초기화 순서 | BLDC,3.1,CW,2500,1000,50,4000,1 | BLDCmotor 설정값 |
-| MT_ST.txt |  |  | RC, Dynamixel morot는 설정값 없음 |
+| MT_ST.txt | BLDC,축ID,센서방향,모션각도,초기위치값,감속비, 한바퀴카운트, 초기화 순서 | BLDC,3.1,CW,2500,1000,50,4000,1 | BLDCmotor 설정값, C, Dynamixel morot는 설정값 없음 |
 | MT_UN.txt |  |  |  |
 
 - MT_ST 설정값 내용
-
 ![MT_ST 설정값](https://user-images.githubusercontent.com/77485097/228452030-a25bdf4f-14f5-4063-8f0a-6c7db159ca9f.png)
 
 ### Midi
